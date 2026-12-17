@@ -158,6 +158,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .note { font-size: 13px; color: var(--muted); }
 .tag { align-self: flex-start; padding: 5px 12px; border-radius: 999px; font-size: 13.5px; font-weight: 600; }
 .tag.award { background: var(--gold-soft); color: var(--gold); }
+.tag.event { background: var(--accent-soft); color: var(--accent); }
 
 .featured { display: grid; grid-template-columns: 1.15fr 1fr; margin-bottom: 24px; }
 .featured .project-body { padding: 36px; }
@@ -172,6 +173,24 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   box-shadow: var(--shadow); transition: transform .4s ease;
 }
 .shot:hover img { transform: translateY(-4px); }
+.shot.phones {
+  display: flex; align-items: center; justify-content: center; gap: 3%;
+  padding: 36px 20px;
+}
+.phone {
+  flex: 0 1 31.5%; aspect-ratio: 520 / 1060; overflow: hidden;
+  border: 6px solid #17201b; border-radius: 22px; background: #17201b;
+  box-shadow: var(--shadow); transition: transform .4s ease;
+}
+.phone:nth-child(2) { transform: translateY(-14px); }
+.shot.phones img {
+  display: block; width: 100%; height: 100%; min-height: 0; max-width: 100%;
+  object-fit: cover; object-position: top; border: 0; border-radius: 15px; box-shadow: none;
+}
+.shot.phones:hover img { transform: none; }
+.shot.phones:hover .phone { transform: translateY(-4px); }
+.shot.phones:hover .phone:nth-child(2) { transform: translateY(-18px); }
+@media (prefers-reduced-motion: reduce) { .phone { transition: none; } }
 .browser { position: absolute; top: 18px; left: 36px; display: flex; gap: 6px; }
 .browser i { width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
 @media (max-width: 900px) {
@@ -179,6 +198,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .shot { border-right: 0; border-bottom: 1px solid var(--line); padding: 40px 0 0 20px; }
   .shot img { min-height: 0; height: auto; width: 140%; }
   .browser { left: 20px; top: 16px; }
+  .shot.phones { padding: 32px 16px 24px; }
+  .shot.phones img { width: 100%; height: 100%; }
+  .phone { border-width: 4px; border-radius: 16px; }
+  .shot.phones img { border-radius: 12px; }
   .featured .project-body { padding: 24px; }
 }
 

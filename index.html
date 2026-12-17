@@ -4,11 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Newal E. Mohammed · Full-Stack Developer</title>
-  <meta name="description" content="Newal E. Mohammed is a full-stack developer in Ethiopia who builds fast, accessible websites and web apps. Top 3 at the ALX Accessibility Hackathon.">
+  <meta name="description" content="Newal E. Mohammed is a full-stack developer in Ethiopia who builds fast, accessible, secure websites and web apps. Top 3 at the ALX Accessibility Hackathon.">
+  <link rel="canonical" href="https://newal-dev.github.io/newal-portfolio/">
   <meta property="og:title" content="Newal E. Mohammed · Full-Stack Developer">
-  <meta property="og:description" content="Fast, accessible websites and web apps. Top 3 at the ALX Accessibility Hackathon.">
+  <meta property="og:description" content="Fast, accessible, secure websites and web apps. Top 3 at the ALX Accessibility Hackathon.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="images/inclusive-access.jpg">
+  <meta property="og:url" content="https://newal-dev.github.io/newal-portfolio/">
+  <meta property="og:image" content="https://newal-dev.github.io/newal-portfolio/images/inclusive-access.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c5d43'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='38' fill='%23fff'%3EN%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,7 +44,7 @@
       <div class="wrap">
         <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Available for new projects</p>
         <h1>I build websites and web apps that are <em>fast</em>, <em>accessible</em> and made to last.</h1>
-        <p class="lede">I'm Newal, a full-stack developer in Ethiopia and a 4th-year Computer Science student (3.94 GPA). From business websites to role-based systems with logins and dashboards, I take projects from first idea to live launch.</p>
+        <p class="lede">I'm Newal, a full-stack developer in Ethiopia and a 4th-year Computer Science student (3.94 GPA). From business websites to role-based systems with logins and dashboards, I take projects from first idea to live launch, with privacy and security built in from the start.</p>
         <div class="actions">
           <a class="btn primary" href="mailto:newalelias71@gmail.com?subject=Website%20project">Start a project</a>
           <a class="btn" href="#work">See my work</a>
@@ -49,7 +52,7 @@
 
         <ul class="stats" aria-label="Highlights">
           <li><strong>Top 3</strong><span>ALX Accessibility Hackathon</span></li>
-          <li><strong>3</strong><span>live sites you can open today</span></li>
+          <li><strong>4</strong><span>live sites you can open today</span></li>
           <li><strong>6</strong><span>languages supported in one product</span></li>
           <li><strong>150+</strong><span>automated tests on every change</span></li>
         </ul>
@@ -63,6 +66,32 @@
           <p class="kicker">Selected work</p>
           <h2 id="work-h">Projects people actually use</h2>
         </div>
+
+        <article class="project featured">
+          <a class="shot phones" href="https://home-recipes-mqnp.onrender.com" target="_blank" rel="noopener" aria-label="Open the Dimts live demo">
+            <span class="phone"><img src="images/dimts/1-recipe-site.png" width="520" height="1125" loading="lazy" alt="What anyone sees: an ordinary Amharic recipe site."></span>
+            <span class="phone"><img src="images/dimts/2-needs.png" width="520" height="1125" loading="lazy" alt="Behind Tips: she says or taps what she needs, in her own language."></span>
+            <span class="phone"><img src="images/dimts/3-results.png" width="520" height="1125" loading="lazy" alt="Her rights and real support services near her, starting with the free 7711 legal-aid line."></span>
+          </a>
+          <div class="project-body">
+            <p class="tag event">BRUH-Enat Women's Tech Innovation Hackathon 2026 · Team lead</p>
+            <h3>Dimts: hidden, encrypted GBV support</h3>
+            <p>To anyone else it's a working recipe site. Behind one button, a woman can say or tap what she needs, see real support services near her, and ask for a call-back at a safe time. Built around one question: what if an abuser checks her phone?</p>
+            <ul class="points">
+              <li>Encrypted on her phone before it's sent (ECDH P-256, AES-256-GCM): the server stores requests it can't read</li>
+              <li>A written threat model: quick exit, no traces on the phone, auto-delete after 30 days, and an honest list of what it can't protect against</li>
+              <li>Privacy claims are tested, not just promised: 67 automated tests, including browser tests that check nothing is left on the phone</li>
+              <li>Voice-first in Amharic, four languages, and a USSD menu for basic phones</li>
+            </ul>
+            <p class="stack">Node.js · Express · SQLite · Web Crypto · Playwright · GitHub Actions</p>
+            <div class="links">
+              <a class="btn small primary" href="https://home-recipes-mqnp.onrender.com" target="_blank" rel="noopener">Live demo</a>
+              <a class="btn small" href="https://github.com/newal-dev/dimts" target="_blank" rel="noopener">Code</a>
+              <a class="btn small" href="https://github.com/newal-dev/dimts/blob/main/docs/THREAT_MODEL.md" target="_blank" rel="noopener">Threat model</a>
+            </div>
+            <p class="note">Team lead, full stack and pitch, with Megdelawit Abrham (AI and voice) and Axumawit Hailay (design). Demo uses synthetic data only: press <strong>Tips</strong> to open it. Free hosting, so the first visit can take up to a minute.</p>
+          </div>
+        </article>
 
         <article class="project featured">
           <a class="shot" href="https://inclusive-access.onrender.com/site/" target="_blank" rel="noopener">
@@ -82,7 +111,7 @@
             <p class="stack">Node.js · Web Components · REST API · Docker · Playwright</p>
             <div class="links">
               <a class="btn small primary" href="https://inclusive-access.onrender.com/site/" target="_blank" rel="noopener">Live demo</a>
-              <a class="btn small" href="https://github.com/newal-dev/new-track1" target="_blank" rel="noopener">Code</a>
+              <a class="btn small" href="https://github.com/newal-dev/inclusive-access" target="_blank" rel="noopener">Code</a>
             </div>
             <p class="note">Free hosting: the demo can take up to a minute to wake up on the first visit.</p>
           </div>
@@ -206,14 +235,24 @@
           </div>
           <ol class="timeline">
             <li>
+              <h3>Pulse Marketing Services PLC</h3>
+              <p class="role">Website Developer</p>
+              <p>Building the new company website for this field marketing and retail agency (a Smollan company): services, offices, case studies and client work, fast on slow connections.</p>
+            </li>
+            <li>
               <h3>Reflect Logistics and Transport PLC</h3>
-              <p class="role">Software Developer (Internship)</p>
-              <p>Helped design and build the company's internal operations platform for shipments, fleet, customers and finance, with separate access for each role.</p>
+              <p class="role">Web Developer Intern</p>
+              <p>Built the company's public website, and helped design and build its internal operations platform for shipments, fleet, customers and finance, with separate access for each role.</p>
             </li>
             <li>
               <h3>ConDigital</h3>
               <p class="role">AI Trainer</p>
               <p>Recorded step-by-step demonstrations of real marketing workflows, used as training data to teach AI systems how to carry out those tasks.</p>
+            </li>
+            <li>
+              <h3>BRUH-Enat Women's Tech Innovation Hackathon 2026</h3>
+              <p class="role">Team lead, full stack and pitch</p>
+              <p>Led a team of three to build Dimts, a hidden, end-to-end encrypted way for women to reach GBV support, with a written threat model.</p>
             </li>
             <li>
               <h3>ALX Accessibility Hackathon</h3>
@@ -231,10 +270,11 @@
           <dl class="skills">
             <div><dt>Frontend</dt><dd>HTML, CSS, JavaScript, React, Next.js, TanStack Query</dd></div>
             <div><dt>Backend</dt><dd>Node.js, Express, REST APIs, Prisma, PHP</dd></div>
-            <div><dt>Databases</dt><dd>PostgreSQL, MySQL, SQL Server</dd></div>
+            <div><dt>Databases</dt><dd>PostgreSQL, MySQL, SQLite, SQL Server</dd></div>
+            <div><dt>Security</dt><dd>Hashed passwords, JWT, role-based access, Web Crypto encryption, Content-Security-Policy, threat modelling</dd></div>
             <div><dt>Quality</dt><dd>Accessibility (WCAG 2.2), Playwright, automated testing</dd></div>
             <div><dt>Hosting</dt><dd>Vercel, Render, Neon, Docker, GitHub Actions</dd></div>
-            <div><dt>Learning now</dt><dd>Machine learning and AI-powered features</dd></div>
+            <div><dt>Learning now</dt><dd>Cyber security (Linux, OverTheWire, picoCTF), machine learning and AI-powered features</dd></div>
           </dl>
           <p class="edu"><strong>Education</strong> · BSc Computer Science, 4th year · GPA 3.94</p>
         </div>
