@@ -4,4 +4,4 @@ My personal portfolio website: selected projects, the services I offer, experien
 
 **Live:** https://newal-dev.github.io/newal-portfolio/
 
-Built with plain HTML and CSS (no framework or build step), responsive on phones, with light and dark mode and accessible markup.
+Built with plain HTML, CSS and a little JavaScript (no framework or build step). The woven patterns are inspired by tibeb, the border on traditional Ethiopian cloth. Responsive, with light and dark mode, and still for anyone who asks for reduced motion.
