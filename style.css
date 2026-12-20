@@ -11,12 +11,12 @@
   /* Thread colours for the woven parts */
   --t-green: #1c5d43;
   --t-gold: #d19a2a;
-  --t-red: #a8432f;
+  --t-soft: #86b09b;
   --cloth: #fffdf8;
   --cloth-dot: #ebe5d8;
   --radius: 10px;
   --serif: "Besley", Georgia, "Times New Roman", serif;
-  --sans: "Atkinson Hyperlegible Next", "Noto Sans Ethiopic", system-ui, "Segoe UI", sans-serif;
+  --sans: "Atkinson Hyperlegible Next", system-ui, "Segoe UI", sans-serif;
   color-scheme: light;
 }
 
@@ -33,7 +33,7 @@
     --gold: #f0c36a;
     --t-green: #6fcf9f;
     --t-gold: #f0c36a;
-    --t-red: #e0745c;
+    --t-soft: #3d765b;
     --cloth: #18201b;
     --cloth-dot: #263029;
     color-scheme: dark;
@@ -59,7 +59,7 @@ p { text-wrap: pretty; }
 .s-ink { fill: var(--ink); }
 .s-green { fill: var(--t-green); }
 .s-gold { fill: var(--t-gold); }
-.s-red { fill: var(--t-red); }
+.s-soft { fill: var(--t-soft); }
 .s-cloth { fill: var(--accent-ink); }
 
 .skip {
@@ -111,12 +111,11 @@ p { text-wrap: pretty; }
   box-shadow: 0 0 0 1px var(--line), 0 18px 40px -18px rgba(23, 32, 27, .35);
 }
 .cloth canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
-.cloth-fallback { font: 800 84px/1 var(--sans); }
-.woven .cloth-fallback { visibility: hidden; }
 .loom-caption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; margin-top: 14px; font-size: 16px; }
-.loom-caption #greeting { font-weight: 600; }
+.loom-caption a { font-weight: 600; text-underline-offset: 4px; text-decoration-color: var(--line); }
+.loom-caption a:hover { text-decoration-color: currentColor; }
 .loom-hint { color: var(--muted); }
-html:not(.js) .loom-hint { display: none; }
+html:not(.js) .loom { display: none; }
 
 /* Woven border between sections; it slides as you scroll */
 .band { height: 44px; overflow: hidden; background: var(--cloth); border-block: 1px solid var(--line); }
@@ -147,6 +146,7 @@ html:not(.js) .loom-hint { display: none; }
 .shot.phones:hover .phone { translate: 0 -8px; }
 .shot.phones:hover .phone:nth-child(2) { translate: 0 -22px; }
 
+.feature, .card { scroll-margin-top: 16px; }
 .feature h3 { font-size: clamp(28px, 3vw, 36px); }
 .feature-body { display: grid; gap: 16px; justify-items: start; }
 .feature-body > p:not([class]), .card-body > p:not([class]) { color: var(--muted); }
@@ -213,7 +213,7 @@ details li::before { content: ""; position: absolute; left: 0; top: .55em; width
 .two-col { display: grid; grid-template-columns: 1.05fr 1fr; gap: 72px; }
 .timeline { display: grid; gap: 30px; padding-left: 30px; border-left: 4px dotted var(--t-green); }
 .timeline li { position: relative; }
-.timeline li::before { content: ""; position: absolute; left: -39px; top: 5px; width: 14px; height: 14px; rotate: 45deg; background: var(--t-red); box-shadow: 0 0 0 4px var(--bg); }
+.timeline li::before { content: ""; position: absolute; left: -39px; top: 5px; width: 14px; height: 14px; rotate: 45deg; background: var(--t-gold); box-shadow: 0 0 0 4px var(--bg); }
 .timeline h3 { font-size: 20px; }
 .role { color: var(--accent); font-weight: 600; font-size: 17px; margin: 4px 0; }
 .timeline p:not(.role) { color: var(--muted); font-size: 17px; }
@@ -234,7 +234,7 @@ details li::before { content: ""; position: absolute; left: 0; top: .55em; width
 @media (max-width: 900px) {
   .hero { padding: 40px 0 56px; }
   .hero-grid, .lock-grid, .two-col { grid-template-columns: minmax(0, 1fr); gap: 44px; }
-  .cloth { aspect-ratio: 1 / .78; }
+  .cloth { aspect-ratio: 1 / .92; }
   .section { padding: 64px 0; }
   .section > .wrap > h2, .two-col h2 { margin-bottom: 28px; }
   .feature, .feature.flip { grid-template-columns: minmax(0, 1fr); gap: 24px; margin-bottom: 56px; }
