@@ -181,7 +181,7 @@ details li::before { content: ""; position: absolute; left: 0; top: .55em; width
 
 /* Encryption demo */
 .sec-lede { max-width: 62ch; margin-top: -16px; font-size: 19px; color: var(--muted); }
-.sec-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 36px 0 72px; }
+.sec-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin: 36px 0 72px; }
 .sec-cards li { display: grid; gap: 10px; align-content: start; padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
 .sec-cards h3 { font-size: 21px; }
 .sec-cards p { color: var(--muted); font-size: 17px; }
