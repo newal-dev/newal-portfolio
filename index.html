@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Newal E. Mohammed · Web Developer</title>
-  <meta name="description" content="Newal E. Mohammed is a web developer in Ethiopia who builds websites and online systems that are easy to use, work on small phones and keep people's information private.">
+  <title>Newal E. Mohammed · Web Developer, Learning Cybersecurity</title>
+  <meta name="description" content="Newal E. Mohammed is a web developer in Ethiopia moving into cybersecurity, building websites and online systems that are easy to use, work on small phones and keep people's information private.">
   <link rel="canonical" href="https://newal-portfolio-inky.vercel.app/">
-  <meta property="og:title" content="Newal E. Mohammed · Web Developer">
+  <meta property="og:title" content="Newal E. Mohammed · Web Developer, Learning Cybersecurity">
   <meta property="og:description" content="Websites and online systems that are easy to use, work on small phones and keep people's information private.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://newal-portfolio-inky.vercel.app/">
@@ -36,6 +36,7 @@
       <nav aria-label="Main">
         <ul>
           <li><a href="#work">Work</a></li>
+          <li><a href="#security">Security</a></li>
           <li><a href="#services">Services</a></li>
           <li><a href="#prices">Prices</a></li>
           <li><a href="#experience">Experience</a></li>
@@ -51,7 +52,7 @@
       <div class="wrap hero-grid">
         <div class="hero-text">
           <h1><span>I'm Newal.</span> I build websites people can trust.</h1>
-          <p class="lede">I'm a web developer and Computer Science student in Ethiopia. I make websites and online systems for businesses. They're easy to use, they work on small phones, and they keep people's information private.</p>
+          <p class="lede">I'm a web developer and Computer Science student in Ethiopia, moving into cybersecurity. I make websites and online systems for businesses. They're easy to use, they work on small phones, and they keep people's information private.</p>
           <div class="actions">
             <a class="btn primary" href="mailto:newalelias71@gmail.com?subject=Website%20project">Start a project</a>
             <a class="btn" href="#work">See my work</a>
@@ -168,11 +169,31 @@
       </div>
     </section>
 
-    <!-- Try it: real encryption in the browser -->
-    <section class="section alt" id="privacy" aria-labelledby="privacy-h">
-      <div class="wrap lock-grid">
+    <!-- Security -->
+    <section class="section alt" id="security" aria-labelledby="security-h">
+      <div class="wrap">
+        <h2 id="security-h">Security work</h2>
+        <p class="sec-lede">I'm moving into cybersecurity. I start each project by asking who might attack it and what they would want, then I build the defence and a test that proves it works.</p>
+        <ul class="sec-cards">
+          <li>
+            <h3>Threat modelling</h3>
+            <p>For Dimts I mapped three attackers (someone checking her phone, a breached server, and someone forcing her to show her code) to a defence and an automated test each.</p>
+            <a href="https://github.com/newal-dev/dimts/blob/main/docs/THREAT_MODEL.md" target="_blank" rel="noopener">Read the threat model</a>
+          </li>
+          <li>
+            <h3>Reviewing my own work</h3>
+            <p>After the hackathon I looked for holes in my own design. I found two ways the disguise could be exposed, wrote them up and removed the one in the code.</p>
+            <a href="https://github.com/newal-dev/dimts/blob/main/docs/THREAT_MODEL.md#the-demo-address-is-not-disguised" target="_blank" rel="noopener">See what I found</a>
+          </li>
+          <li>
+            <h3>Access control and audit trails</h3>
+            <p>The property platform checks every permission in three places, not just in the menu. The Reflect system rejects invalid status changes and records who changed each shipment and payment.</p>
+          </li>
+        </ul>
+
+        <div class="lock-grid">
         <div>
-          <h2 id="privacy-h">See what the server sees</h2>
+          <h3 class="lock-h" id="privacy-h">See what the server sees</h3>
           <p>In Dimts, a message is locked on the phone before it is sent. Type something here and watch the copy a server would keep.</p>
           <p class="note">This uses your browser's own AES-256 encryption. Nothing you type leaves this page.</p>
         </div>
@@ -182,6 +203,15 @@
           <p class="lock-label" id="cipher-label">What the server keeps</p>
           <p class="cipher" id="cipher" role="img" aria-labelledby="cipher-label">Turn on JavaScript to try this.</p>
         </div>
+        </div>
+
+        <h3 class="lock-h">My learning path</h3>
+        <ol class="path">
+          <li class="now"><strong>OverTheWire Bandit</strong><span>Linux, SSH and file permissions</span><progress max="34" value="12" aria-label="Bandit progress">12 of 34</progress><span class="path-count">Level 12 of 34</span></li>
+          <li><strong>picoCTF</strong><span>Capture-the-flag challenges: web, crypto and forensics</span><span class="path-count">Next</span></li>
+          <li><strong>TryHackMe</strong><span>Guided labs on attack and defence</span><span class="path-count">After that</span></li>
+          <li><strong>A certification</strong><span>An entry-level security certificate</span><span class="path-count">Goal</span></li>
+        </ol>
       </div>
     </section>
 
@@ -255,7 +285,7 @@
             <div><dt>Security</dt><dd>Password hashing, JWT, role-based access, Web Crypto, threat modelling</dd></div>
             <div><dt>Quality</dt><dd>Accessibility (WCAG 2.2), Playwright</dd></div>
             <div><dt>Hosting</dt><dd>Vercel, Render, Neon, Docker, GitHub Actions</dd></div>
-            <div><dt>Learning now</dt><dd>Cyber security (Linux, OverTheWire, picoCTF) and machine learning</dd></div>
+            <div><dt>Learning now</dt><dd>Cybersecurity: OverTheWire Bandit (level 12 of 34), then picoCTF and TryHackMe</dd></div>
             <div><dt>Studying</dt><dd>BSc Computer Science, 4th year, 3.94 GPA</dd></div>
           </dl>
         </div>
